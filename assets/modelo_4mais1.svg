@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" role="img" aria-label="Diagrama do modelo 4+1">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0a0a0a"/>
+      <stop offset="100%" stop-color="#161616"/>
+    </linearGradient>
+    <linearGradient id="stroke" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#7a7a7a"/>
+      <stop offset="100%" stop-color="#efefef"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="760" rx="32" fill="url(#bg)"/>
+  <g stroke="#7b7b7b" stroke-width="4" opacity="0.7">
+    <line x1="600" y1="180" x2="600" y2="300"/>
+    <line x1="600" y1="460" x2="600" y2="580"/>
+    <line x1="350" y1="380" x2="470" y2="380"/>
+    <line x1="730" y1="380" x2="850" y2="380"/>
+  </g>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <rect x="450" y="300" width="300" height="160" rx="28" fill="#f5f5f5"/>
+    <text x="600" y="355" text-anchor="middle" font-size="30" fill="#121212" font-weight="800">Cenários</text>
+    <text x="600" y="392" text-anchor="middle" font-size="52" fill="#121212" font-weight="900">+1</text>
+    <text x="600" y="425" text-anchor="middle" font-size="22" fill="#333333">Integra, valida e ilustra</text>
+
+    <rect x="420" y="70" width="360" height="120" rx="24" fill="#111111" stroke="url(#stroke)" stroke-width="3"/>
+    <text x="600" y="120" text-anchor="middle" font-size="34" fill="#ffffff" font-weight="800">Visão Lógica</text>
+    <text x="600" y="152" text-anchor="middle" font-size="22" fill="#d8d8d8">Funcionalidade e abstrações</text>
+
+    <rect x="420" y="570" width="360" height="120" rx="24" fill="#111111" stroke="url(#stroke)" stroke-width="3"/>
+    <text x="600" y="620" text-anchor="middle" font-size="34" fill="#ffffff" font-weight="800">Visão Física</text>
+    <text x="600" y="652" text-anchor="middle" font-size="22" fill="#d8d8d8">Mapeamento para hardware</text>
+
+    <rect x="90" y="320" width="280" height="120" rx="24" fill="#111111" stroke="url(#stroke)" stroke-width="3"/>
+    <text x="230" y="370" text-anchor="middle" font-size="32" fill="#ffffff" font-weight="800">Processo</text>
+    <text x="230" y="402" text-anchor="middle" font-size="20" fill="#d8d8d8">Concorrência e execução</text>
+
+    <rect x="830" y="320" width="280" height="120" rx="24" fill="#111111" stroke="url(#stroke)" stroke-width="3"/>
+    <text x="970" y="370" text-anchor="middle" font-size="32" fill="#ffffff" font-weight="800">Desenvolvimento</text>
+    <text x="970" y="402" text-anchor="middle" font-size="20" fill="#d8d8d8">Módulos, camadas e times</text>
+  </g>
+</svg>
